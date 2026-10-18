@@ -34,3 +34,25 @@ git add lib/greeter.sh
 git commit -m "Added greeter function"
 ```
 
+# Update lib/hello.sh, stage and commit
+
+`lib/hello.sh`:
+
+```bash
+#!/bin/bash
+
+source lib/greeter.sh
+
+name="$1"
+if [ -z "$name" ]; then
+    name="World"
+fi
+
+Greeter "$name"
+```
+
+```bash
+git add lib/hello.sh
+git commit -m "Hello uses greeter"
+```
+

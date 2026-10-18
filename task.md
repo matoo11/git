@@ -58,7 +58,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 ## 9. Branching — [09-branching.md](work/09-branching.md)
 - [x] Create + switch to `greet`
 - [x] Add `lib/greeter.sh`, commit
-- [ ] Update `lib/hello.sh`, commit
+- [x] Update `lib/hello.sh`, commit
 - [ ] Update `Makefile` comment, commit
 - [ ] Back on `main`: diff `Makefile`, `hello.sh`, `greeter.sh` vs `greet`
 - [ ] Add `README.md` on `main`, commit
