@@ -9,9 +9,9 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Configure username and email
 
 ## 2. Git commits to commit — [02-git-commits-to-commit.md](work/02-git-commits-to-commit.md)
-- [ ] Create `work/hello/hello.sh` with `echo "Hello, World"`
-- [ ] `git init` inside `hello/`
-- [ ] Check status, act on it (stage + commit)
+- [x] Create `work/hello/hello.sh` with `echo "Hello, World"`
+- [x] `git init` inside `hello/`
+- [x] Check status, act on it (stage + commit)
 - [ ] Change to `#!/bin/bash` + `echo "Hello, $1"`, stage, commit (clean tree)
 - [ ] Add comment + default name version, stage it
 - [ ] Commit 1: comment on line 3 only

@@ -3,19 +3,31 @@
 # Create the hello directory and hello.sh (echo "Hello, World")
 
 ```bash
-<Write the command here>
+mkdir hello
+cd hello
+echo 'echo "Hello, World"' > hello.sh
 ```
 
 # Initialize the git repository in hello/
 
 ```bash
-<Write the command here>
+git init
 ```
+
+This makes a new empty git repo inside `hello/`.
 
 # Check the status and act accordingly (stage + commit)
 
 ```bash
-<Write the command here>
+git status
+```
+
+Git says `hello.sh` is **untracked**. This means git does not watch it yet.
+So I add it and commit it:
+
+```bash
+git add hello.sh
+git commit -m "First commit"
 ```
 
 # Change hello.sh to use $1
