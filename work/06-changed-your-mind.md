@@ -138,3 +138,21 @@ git log --oneline --decorate
 6ab7739 First commit
 ```
 
+# Show logs including the deleted commits (oops)
+
+The commits are not really gone. The tag `oops` still points to them.
+`--all` shows commits from all branches **and tags**:
+
+```bash
+git log --oneline --decorate --all
+```
+
+```
+c4b32f4 (tag: oops) Revert "unwanted comment"
+22f653d unwanted comment
+90aeb9d (HEAD -> main, tag: v1) Add default value for name
+4f5b6df (tag: v1-beta) Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
+```
+
