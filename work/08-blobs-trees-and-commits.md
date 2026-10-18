@@ -95,3 +95,18 @@ Added a Makefile
 
 A commit has: a **tree** (the files), a **parent** (the commit before), the author, the committer and the message.
 
+# Dump the directory tree referenced by the commit
+
+```bash
+git cat-file -p e49dbd0
+```
+
+```
+100644 blob 407082da4bc68dba41102de9599b0a7c9def931b	Makefile
+040000 tree 7d9f22dcae301648c44efa62259ebf129ada2b14	lib
+```
+
+The root folder has one file (**blob**) `Makefile` and one folder (**tree**) `lib`.
+
+(Short way: `git ls-tree HEAD`.)
+
