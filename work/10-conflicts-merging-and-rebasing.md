@@ -145,3 +145,28 @@ git log --oneline --graph --all
 * 94d1134 Added a Makefile
 ```
 
+# Go back to the point before the initial merge
+
+Before the first merge, `greet` was at `754049b Updated Makefile`:
+
+```bash
+git switch greet
+git reset --hard 754049b
+```
+
+```
+HEAD is now at 754049b Updated Makefile
+```
+
+```
+* 583c186 (main) Updated hello.sh to read name
+* 8e87c73 Added README
+| * 754049b (HEAD -> greet) Updated Makefile
+| * 84d65a4 Hello uses greeter
+| * 8a78bf7 Added greeter function
+|/
+* 94d1134 Added a Makefile
+```
+
+The 2 merge commits are gone from `greet`.
+
