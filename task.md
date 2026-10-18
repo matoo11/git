@@ -18,11 +18,11 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Commit 2: lines 4 and 5
 
 ## 3. History — [03-history.md](work/03-history.md)
-- [ ] Show history
-- [ ] One-line history
-- [ ] Last 2 entries
-- [ ] Commits from the last 5 minutes
-- [ ] Custom format: `* e4e3645 2023-06-10 | Added a comment (HEAD -> main) [John Doe]`
+- [x] Show history
+- [x] One-line history
+- [x] Last 2 entries
+- [x] Commits from the last 5 minutes
+- [x] Custom format: `* e4e3645 2023-06-10 | Added a comment (HEAD -> main) [John Doe]`
 
 ## 4. Check it out — [04-check-it-out.md](work/04-check-it-out.md)
 - [ ] Restore first snapshot, print `hello.sh`
