@@ -68,7 +68,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Merge `main` into `greet`
 - [x] On `main`: change `lib/hello.sh` (read name), commit
 - [x] Merge `main` into `greet` → conflict
-- [ ] Resolve accepting `main`, commit
+- [x] Resolve accepting `main`, commit
 - [ ] Reset `greet` to before the first merge
 - [ ] Rebase `greet` onto `main`
 - [ ] Merge `greet` into `main`

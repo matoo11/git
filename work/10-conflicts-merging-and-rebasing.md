@@ -99,3 +99,49 @@ echo "Hello, $my_name"
 - Between `<<<<<<< HEAD` and `=======`: the version from `greet` (where I am).
 - Between `=======` and `>>>>>>> main`: the version from `main`.
 
+# Resolve the conflict (accept changes from main)
+
+The task says: accept the changes from `main`.
+When I merge `main` into `greet`, `main` is **"theirs"**:
+
+```bash
+git checkout --theirs lib/hello.sh
+cat lib/hello.sh
+```
+
+```
+#!/bin/bash
+
+echo "What's your name"
+read my_name
+
+echo "Hello, $my_name"
+```
+
+(I could also open the file, delete the `greet` part and the `<<<<<<<`, `=======`, `>>>>>>>` lines by hand.)
+
+# After resolving, stage the changes and commit
+
+```bash
+git add lib/hello.sh
+git commit --no-edit
+```
+
+```bash
+git log --oneline --graph --all
+```
+
+```
+*   35fcc71 Merge branch 'main' into greet
+|\
+| * 583c186 Updated hello.sh to read name
+* | c6b98d8 Merge branch 'main' into greet
+|\|
+| * 8e87c73 Added README
+* | 754049b Updated Makefile
+* | 84d65a4 Hello uses greeter
+* | 8a78bf7 Added greeter function
+|/
+* 94d1134 Added a Makefile
+```
+
