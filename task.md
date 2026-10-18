@@ -1,0 +1,98 @@
+# Git Project — Task Checklist
+
+Each section has its own file in [work/](work/). Write the commands you actually ran there, plus challenges and lessons learned.
+
+> The exercises themselves are done in `work/hello/` (its own git repository). The auditor checks that repo's commit history.
+
+## 1. Setting Up Git — [01-setting-up-git.md](work/01-setting-up-git.md)
+- [ ] Install Git
+- [ ] Configure username and email
+
+## 2. Git commits to commit — [02-git-commits-to-commit.md](work/02-git-commits-to-commit.md)
+- [ ] Create `work/hello/hello.sh` with `echo "Hello, World"`
+- [ ] `git init` inside `hello/`
+- [ ] Check status, act on it (stage + commit)
+- [ ] Change to `#!/bin/bash` + `echo "Hello, $1"`, stage, commit (clean tree)
+- [ ] Add comment + default name version, stage it
+- [ ] Commit 1: comment on line 3 only
+- [ ] Commit 2: lines 4 and 5
+
+## 3. History — [03-history.md](work/03-history.md)
+- [ ] Show history
+- [ ] One-line history
+- [ ] Last 2 entries
+- [ ] Commits from the last 5 minutes
+- [ ] Custom format: `* e4e3645 2023-06-10 | Added a comment (HEAD -> main) [John Doe]`
+
+## 4. Check it out — [04-check-it-out.md](work/04-check-it-out.md)
+- [ ] Restore first snapshot, print `hello.sh`
+- [ ] Restore second most recent snapshot, print `hello.sh`
+- [ ] Return to latest on `main` (no hashes)
+
+## 5. TAG me — [05-tag-me.md](work/05-tag-me.md)
+- [ ] Tag current version `v1`
+- [ ] Tag previous version `v1-beta` (no hashes)
+- [ ] Move between `v1` and `v1-beta`
+- [ ] List tags
+
+## 6. Changed your mind? — [06-changed-your-mind.md](work/06-changed-your-mind.md)
+- [ ] Bad comment → discard before staging
+- [ ] Unwanted staged comment → unstage and discard
+- [ ] Unwanted committed change → revert commit
+- [ ] Tag latest commit `oops`, reset back to `v1`
+- [ ] Show logs including deleted commits (`oops`)
+- [ ] Remove unreferenced commits (no logs left for them)
+- [ ] Add author comment, commit
+- [ ] Add author email, amend last commit (no new commit)
+
+## 7. Move it — [07-move-it.md](work/07-move-it.md)
+- [ ] `git mv` `hello.sh` → `lib/hello.sh`, commit
+- [ ] Create `Makefile`, commit
+
+## 8. Blobs, trees and commits — [08-blobs-trees-and-commits.md](work/08-blobs-trees-and-commits.md)
+- [ ] Explore `.git/` — explain `objects/`, `config`, `refs/`, `HEAD`
+- [ ] Find latest object hash, print its type and content
+- [ ] Dump the tree of the commit
+- [ ] Dump `lib/` and `hello.sh`
+
+## 9. Branching — [09-branching.md](work/09-branching.md)
+- [ ] Create + switch to `greet`
+- [ ] Add `lib/greeter.sh`, commit
+- [ ] Update `lib/hello.sh`, commit
+- [ ] Update `Makefile` comment, commit
+- [ ] Back on `main`: diff `Makefile`, `hello.sh`, `greeter.sh` vs `greet`
+- [ ] Add `README.md` on `main`, commit
+- [ ] Draw commit tree diagram
+
+## 10. Conflicts, merging and rebasing — [10-conflicts-merging-and-rebasing.md](work/10-conflicts-merging-and-rebasing.md)
+- [ ] Merge `main` into `greet`
+- [ ] On `main`: change `lib/hello.sh` (read name), commit
+- [ ] Merge `main` into `greet` → conflict
+- [ ] Resolve accepting `main`, commit
+- [ ] Reset `greet` to before the first merge
+- [ ] Rebase `greet` onto `main`
+- [ ] Merge `greet` into `main`
+- [ ] Explain fast-forward and merge vs rebase
+
+## 11. Local and remote repositories — [11-local-and-remote-repositories.md](work/11-local-and-remote-repositories.md)
+- [ ] Clone `hello` → `work/cloned_hello`
+- [ ] Show clone logs
+- [ ] Show remote name + details
+- [ ] List local and remote branches
+- [ ] Update `README.md` in original, commit
+- [ ] In clone: fetch, show logs (includes new commit)
+- [ ] Merge `origin/main` into local `main`
+- [ ] Local `greet` tracking `origin/greet`
+- [ ] Add a remote, push `main` and `greet`
+- [ ] Audit answer: single command for fetch + merge
+
+## 12. Bare repositories — [12-bare-repositories.md](work/12-bare-repositories.md)
+- [ ] Explain what a bare repo is and why it's needed
+- [ ] Create bare `hello.git` from `hello`
+- [ ] Add `hello.git` as remote `shared` to `hello`
+- [ ] Update `README.md`, commit, push to shared
+- [ ] In `cloned_hello`: pull from shared
+
+## Submission
+- [ ] Documentation complete in all `work/*.md` files
+- [ ] Push to the Gitea link
