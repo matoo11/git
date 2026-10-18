@@ -90,7 +90,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Explain what a bare repo is and why it's needed
 - [x] Create bare `hello.git` from `hello`
 - [x] Add `hello.git` as remote `shared` to `hello`
-- [ ] Update `README.md`, commit, push to shared
+- [x] Update `README.md`, commit, push to shared
 - [ ] In `cloned_hello`: pull from shared
 
 ## Submission

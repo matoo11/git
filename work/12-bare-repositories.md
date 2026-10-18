@@ -39,3 +39,25 @@ shared	../hello.git (fetch)
 shared	../hello.git (push)
 ```
 
+# Update README.md in the original repo
+
+`README.md`:
+
+```
+This is the Hello World example from the git project.
+(Changed in the original and pushed to shared)
+```
+
+# Commit and push to the shared repo
+
+```bash
+git add README.md
+git commit -m "Added shared comment to readme"
+git push shared main
+```
+
+```
+To ../hello.git
+   c92e780..3fb93f0  main -> main
+```
+
