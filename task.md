@@ -84,7 +84,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Merge `origin/main` into local `main`
 - [x] Local `greet` tracking `origin/greet`
 - [x] Add a remote, push `main` and `greet`
-- [ ] Audit answer: single command for fetch + merge
+- [x] Audit answer: single command for fetch + merge
 
 ## 12. Bare repositories — [12-bare-repositories.md](work/12-bare-repositories.md)
 - [ ] Explain what a bare repo is and why it's needed

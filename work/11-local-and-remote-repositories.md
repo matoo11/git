@@ -203,3 +203,31 @@ b4ae8ba91d5ed852e4877ab30035ec1b2c993bd5	refs/heads/greet
 c92e7806fb13018e0281467ad305e9421d1ddd43	refs/heads/main
 ```
 
+## Audit question
+
+> What is the single git command equivalent to fetch + merge?
+
+```bash
+git pull
+```
+
+`git pull` = `git fetch` + `git merge origin/main` (for the current branch).
+
+---
+
+## Challenges faced
+
+- After `git fetch`, `README.md` did not change. I thought fetch did not work.
+- Pushing to a normal (non-bare) repo can fail if that branch is checked out there.
+
+## Solutions implemented
+
+- `git fetch` only downloads to `origin/main`. I needed `git merge origin/main` to update my branch.
+- For the new remote I used a **bare** repo, so pushing is safe.
+
+## Lessons learned
+
+- `origin` = the repo I cloned from.
+- `origin/main` = my copy of `main` from the remote. It moves only on `fetch` / `pull`.
+- `git fetch` = download only. `git pull` = download + merge.
+- `git branch --track` links a local branch to a remote branch.
