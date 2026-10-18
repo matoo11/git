@@ -53,7 +53,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Explore `.git/` — explain `objects/`, `config`, `refs/`, `HEAD`
 - [x] Find latest object hash, print its type and content
 - [x] Dump the tree of the commit
-- [ ] Dump `lib/` and `hello.sh`
+- [x] Dump `lib/` and `hello.sh`
 
 ## 9. Branching — [09-branching.md](work/09-branching.md)
 - [ ] Create + switch to `greet`

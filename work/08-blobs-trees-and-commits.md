@@ -110,3 +110,58 @@ The root folder has one file (**blob**) `Makefile` and one folder (**tree**) `li
 
 (Short way: `git ls-tree HEAD`.)
 
+# Dump the lib/ directory
+
+```bash
+git cat-file -p 7d9f22d
+```
+
+```
+100644 blob 96257135251f0623fbbbf91ffd3b9796c4795a0e	hello.sh
+```
+
+# Dump the hello.sh file
+
+```bash
+git cat-file -t 9625713
+git cat-file -p 9625713
+```
+
+```
+blob
+#!/bin/bash
+
+# Default is World
+# Author: Jim Weirich (jim@somewhere.com)
+name=${1:-"World"}
+
+echo "Hello, $name"
+```
+
+(Short way without hashes: `git cat-file -p HEAD:lib/hello.sh`.)
+
+Summary:
+
+```
+commit 94d1134
+  └── tree e49dbd0 (root)
+        ├── blob 407082d  Makefile
+        └── tree 7d9f22d  lib/
+              └── blob 9625713  hello.sh
+```
+
+---
+
+## Challenges faced
+
+- The files in `.git/objects/` are compressed. I can't read them with `cat`.
+
+## Solutions implemented
+
+- I used `git cat-file -t` (type) and `git cat-file -p` (content) to read them.
+
+## Lessons learned
+
+- Git has 3 main object types: **commit**, **tree** (a folder) and **blob** (a file's content).
+- A commit points to a tree. A tree points to blobs and other trees.
+- Every object is named by a hash of its content. Same content = same hash.
