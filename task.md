@@ -5,8 +5,8 @@ Each section has its own file in [work/](work/). Write the commands you actually
 > The exercises themselves are done in `work/hello/` (its own git repository). The auditor checks that repo's commit history.
 
 ## 1. Setting Up Git — [01-setting-up-git.md](work/01-setting-up-git.md)
-- [ ] Install Git
-- [ ] Configure username and email
+- [x] Install Git
+- [x] Configure username and email
 
 ## 2. Git commits to commit — [02-git-commits-to-commit.md](work/02-git-commits-to-commit.md)
 - [ ] Create `work/hello/hello.sh` with `echo "Hello, World"`
