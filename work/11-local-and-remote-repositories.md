@@ -156,3 +156,17 @@ This is the Hello World example from the git project.
 
 Now my local `main` has the change.
 
+# Add local branch greet tracking origin/greet
+
+```bash
+git branch --track greet origin/greet
+git branch -vv
+```
+
+```
+  greet b4ae8ba [origin/greet] Updated Makefile
+* main  c92e780 [origin/main] Changed README in original
+```
+
+`[origin/greet]` shows that local `greet` **tracks** the remote `greet`.
+

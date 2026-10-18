@@ -82,7 +82,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Update `README.md` in original, commit
 - [x] In clone: fetch, show logs (includes new commit)
 - [x] Merge `origin/main` into local `main`
-- [ ] Local `greet` tracking `origin/greet`
+- [x] Local `greet` tracking `origin/greet`
 - [ ] Add a remote, push `main` and `greet`
 - [ ] Audit answer: single command for fetch + merge
 
