@@ -16,3 +16,21 @@ Switched to a new branch 'greet'
 
 `-c` means "create". (Old way: `git checkout -b greet`.)
 
+# Create lib/greeter.sh and commit
+
+`lib/greeter.sh`:
+
+```bash
+#!/bin/bash
+
+Greeter() {
+    who="$1"
+    echo "Hello, $who"
+}
+```
+
+```bash
+git add lib/greeter.sh
+git commit -m "Added greeter function"
+```
+
