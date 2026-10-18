@@ -38,7 +38,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 ## 6. Changed your mind? — [06-changed-your-mind.md](work/06-changed-your-mind.md)
 - [x] Bad comment → discard before staging
 - [x] Unwanted staged comment → unstage and discard
-- [ ] Unwanted committed change → revert commit
+- [x] Unwanted committed change → revert commit
 - [ ] Tag latest commit `oops`, reset back to `v1`
 - [ ] Show logs including deleted commits (`oops`)
 - [ ] Remove unreferenced commits (no logs left for them)

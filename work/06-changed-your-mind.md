@@ -70,3 +70,41 @@ nothing to commit, working tree clean
 
 (Old way: `git reset HEAD hello.sh` and `git checkout hello.sh`.)
 
+# Add the unwanted change, stage and commit it
+
+I change `hello.sh` to:
+
+```bash
+#!/bin/bash
+
+# This is an unwanted but committed change
+name=${1:-"World"}
+
+echo "Hello, $name"
+```
+
+```bash
+git add hello.sh
+git commit -m "unwanted comment"
+```
+
+# Revert the committed change
+
+```bash
+git revert HEAD --no-edit
+```
+
+`git revert` makes a **new commit** that does the opposite of the last commit.
+The bad commit stays in the history, but its change is gone.
+
+```bash
+git log --oneline
+```
+
+```
+c4b32f4 Revert "unwanted comment"
+22f653d unwanted comment
+90aeb9d Add default value for name
+...
+```
+
