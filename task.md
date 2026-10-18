@@ -70,7 +70,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Merge `main` into `greet` → conflict
 - [x] Resolve accepting `main`, commit
 - [x] Reset `greet` to before the first merge
-- [ ] Rebase `greet` onto `main`
+- [x] Rebase `greet` onto `main`
 - [ ] Merge `greet` into `main`
 - [ ] Explain fast-forward and merge vs rebase
 

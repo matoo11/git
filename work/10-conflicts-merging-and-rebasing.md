@@ -170,3 +170,42 @@ HEAD is now at 754049b Updated Makefile
 
 The 2 merge commits are gone from `greet`.
 
+# Rebasing greet branch onto main
+
+```bash
+git rebase main
+```
+
+Rebase takes the `greet` commits and puts them again **on top of** `main`, one by one.
+
+The same conflict comes again in `lib/hello.sh`:
+
+```
+CONFLICT (content): Merge conflict in lib/hello.sh
+error: could not apply 84d65a4... Hello uses greeter
+```
+
+I accept `main` again. **In a rebase, `main` is "ours"** (it is the base):
+
+```bash
+git checkout --ours lib/hello.sh
+git add lib/hello.sh
+git rebase --continue
+```
+
+```
+Successfully rebased and updated refs/heads/greet.
+```
+
+```
+* b4ae8ba (HEAD -> greet) Updated Makefile
+* c68449b Added greeter function
+* 583c186 (main) Updated hello.sh to read name
+* 8e87c73 Added README
+* 94d1134 Added a Makefile
+```
+
+The history is a **straight line** now. No merge commits.
+
+Note: the commit `Hello uses greeter` is gone. I kept `main`'s version of `hello.sh`, so this commit had no changes left, and git dropped it.
+
