@@ -25,9 +25,9 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Custom format: `* e4e3645 2023-06-10 | Added a comment (HEAD -> main) [John Doe]`
 
 ## 4. Check it out — [04-check-it-out.md](work/04-check-it-out.md)
-- [ ] Restore first snapshot, print `hello.sh`
-- [ ] Restore second most recent snapshot, print `hello.sh`
-- [ ] Return to latest on `main` (no hashes)
+- [x] Restore first snapshot, print `hello.sh`
+- [x] Restore second most recent snapshot, print `hello.sh`
+- [x] Return to latest on `main` (no hashes)
 
 ## 5. TAG me — [05-tag-me.md](work/05-tag-me.md)
 - [ ] Tag current version `v1`
