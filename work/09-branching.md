@@ -142,3 +142,16 @@ new file mode 100644
 
 The file is **new**. It is only in `greet`.
 
+# Create README.md and commit
+
+I am on `main`. `README.md`:
+
+```
+This is the Hello World example from the git project.
+```
+
+```bash
+git add README.md
+git commit -m "Added README"
+```
+

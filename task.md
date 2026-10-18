@@ -61,7 +61,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Update `lib/hello.sh`, commit
 - [x] Update `Makefile` comment, commit
 - [x] Back on `main`: diff `Makefile`, `hello.sh`, `greeter.sh` vs `greet`
-- [ ] Add `README.md` on `main`, commit
+- [x] Add `README.md` on `main`, commit
 - [ ] Draw commit tree diagram
 
 ## 10. Conflicts, merging and rebasing — [10-conflicts-merging-and-rebasing.md](work/10-conflicts-merging-and-rebasing.md)
