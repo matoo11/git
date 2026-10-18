@@ -1,82 +1,34 @@
 #### Changed your mind?
 
+All commands are run inside `work/hello`.
+
 # Add the bad comment, then discard it before staging
 
-```bash
-<Write the command here>
-```
-
-# Add the unwanted comment, stage it
+I change `hello.sh` to:
 
 ```bash
-<Write the command here>
-```
+#!/bin/bash
 
-# Clean the staging area and discard the changes
+# This is a bad comment. We want to revert it.
+name=${1:-"World"}
+
+echo "Hello, $name"
+```
 
 ```bash
-<Write the command here>
+git status --short
 ```
 
-# Add the unwanted change, stage and commit it
+```
+ M hello.sh
+```
+
+The file is changed but **not staged**. To throw away the change:
 
 ```bash
-<Write the command here>
+git restore hello.sh
+cat hello.sh
 ```
 
-# Revert the committed change
+The file is back to the last commit.
 
-```bash
-<Write the command here>
-```
-
-# Tag the latest commit as oops
-
-```bash
-<Write the command here>
-```
-
-# Remove commits after v1 (HEAD points to v1)
-
-```bash
-<Write the command here>
-```
-
-# Show logs including the deleted commits (oops)
-
-```bash
-<Write the command here>
-```
-
-# Clean unreferenced commits (no logs for deleted commits)
-
-```bash
-<Write the command here>
-```
-
-# Add the author comment and commit
-
-```bash
-<Write the command here>
-```
-
-# Add the author email and amend the last commit
-
-```bash
-<Write the command here>
-```
-
-
----
-
-## Challenges faced
-
--
-
-## Solutions implemented
-
--
-
-## Lessons learned
-
--

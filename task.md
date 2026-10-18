@@ -36,7 +36,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] List tags
 
 ## 6. Changed your mind? — [06-changed-your-mind.md](work/06-changed-your-mind.md)
-- [ ] Bad comment → discard before staging
+- [x] Bad comment → discard before staging
 - [ ] Unwanted staged comment → unstage and discard
 - [ ] Unwanted committed change → revert commit
 - [ ] Tag latest commit `oops`, reset back to `v1`
