@@ -47,7 +47,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 
 ## 7. Move it — [07-move-it.md](work/07-move-it.md)
 - [x] `git mv` `hello.sh` → `lib/hello.sh`, commit
-- [ ] Create `Makefile`, commit
+- [x] Create `Makefile`, commit
 
 ## 8. Blobs, trees and commits — [08-blobs-trees-and-commits.md](work/08-blobs-trees-and-commits.md)
 - [ ] Explore `.git/` — explain `objects/`, `config`, `refs/`, `HEAD`
