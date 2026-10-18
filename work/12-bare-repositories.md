@@ -1,50 +1,13 @@
 #### Bare repositories
 
-# Create bare repo hello.git from hello
-
-```bash
-<Write the command here>
-```
-
-# Add hello.git as a remote to hello
-
-```bash
-<Write the command here>
-```
-
-# Update README.md in the original repo
-
-```bash
-<Write the command here>
-```
-
-# Commit and push to the shared repo
-
-```bash
-<Write the command here>
-```
-
-# In cloned_hello: pull the changes from shared
-
-```bash
-<Write the command here>
-```
-
-
----
-
-## Challenges faced
-
--
-
-## Solutions implemented
-
--
-
-## Lessons learned
-
--
-
 ## What is a bare repository and why is it needed?
 
-<Explain here>
+A **bare repository** is a git repo **without a working folder**. It has only the git data (the content of `.git/`): objects, refs, config and HEAD. You can't see or edit the files in it.
+
+Why it is needed:
+- It is used as a **shared / central** repo. Everyone pushes to it and pulls from it (like GitHub or Gitea on a server).
+- Nobody works inside it, so a push can never break someone's open files.
+- Git does not let you push to a branch that is checked out in a normal repo. A bare repo has no checked-out branch, so pushing is always safe.
+
+By convention, the name of a bare repo ends with `.git`.
+

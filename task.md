@@ -87,7 +87,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Audit answer: single command for fetch + merge
 
 ## 12. Bare repositories — [12-bare-repositories.md](work/12-bare-repositories.md)
-- [ ] Explain what a bare repo is and why it's needed
+- [x] Explain what a bare repo is and why it's needed
 - [ ] Create bare `hello.git` from `hello`
 - [ ] Add `hello.git` as remote `shared` to `hello`
 - [ ] Update `README.md`, commit, push to shared
