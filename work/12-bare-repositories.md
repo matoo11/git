@@ -61,3 +61,57 @@ To ../hello.git
    c92e780..3fb93f0  main -> main
 ```
 
+# In cloned_hello: pull the changes from shared
+
+`cloned_hello` does not know `shared` yet, so I add it first:
+
+```bash
+cd ../cloned_hello
+git remote add shared ../hello.git
+git switch main
+git pull shared main
+```
+
+```
+From ../hello
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> shared/main
+Updating c92e780..3fb93f0
+Fast-forward
+ README.md | 2 +-
+```
+
+```bash
+cat README.md
+git log --oneline -2
+```
+
+```
+This is the Hello World example from the git project.
+(Changed in the original and pushed to shared)
+
+3fb93f0 Added shared comment to readme
+c92e780 Changed README in original
+```
+
+The change went: `hello` → push → `hello.git` → pull → `cloned_hello`.
+
+```
+hello  ──push──►  hello.git (bare, shared)  ──pull──►  cloned_hello
+```
+
+---
+
+## Challenges faced
+
+- `cloned_hello` was cloned from `hello`, not from `hello.git`. So it did not have the `shared` remote.
+
+## Solutions implemented
+
+- I added the remote in `cloned_hello` too: `git remote add shared ../hello.git`.
+
+## Lessons learned
+
+- `git clone --bare` makes a repo with only the git data, no working files.
+- A bare repo is the right kind of repo to push to. Servers like Gitea keep bare repos.
+- A repo can have many remotes (`origin`, `shared`, ...). I choose one when I push or pull.
