@@ -60,7 +60,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Add `lib/greeter.sh`, commit
 - [x] Update `lib/hello.sh`, commit
 - [x] Update `Makefile` comment, commit
-- [ ] Back on `main`: diff `Makefile`, `hello.sh`, `greeter.sh` vs `greet`
+- [x] Back on `main`: diff `Makefile`, `hello.sh`, `greeter.sh` vs `greet`
 - [ ] Add `README.md` on `main`, commit
 - [ ] Draw commit tree diagram
 
