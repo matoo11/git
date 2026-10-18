@@ -23,6 +23,7 @@ Learning version control with Git, from first commits to bare repositories.
     ├── 12-bare-repositories.md
     ├── hello/           # exercise repo (created in task 2)
     ├── cloned_hello/    # clone (created in task 11)
+    ├── remote_hello.git/ # extra remote (created in task 11)
     └── hello.git/       # bare repo (created in task 12)
 ```
 

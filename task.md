@@ -94,5 +94,5 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] In `cloned_hello`: pull from shared
 
 ## Submission
-- [ ] Documentation complete in all `work/*.md` files
+- [x] Documentation complete in all `work/*.md` files
 - [ ] Push to the Gitea link
