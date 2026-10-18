@@ -76,7 +76,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 
 ## 11. Local and remote repositories — [11-local-and-remote-repositories.md](work/11-local-and-remote-repositories.md)
 - [x] Clone `hello` → `work/cloned_hello`
-- [ ] Show clone logs
+- [x] Show clone logs
 - [ ] Show remote name + details
 - [ ] List local and remote branches
 - [ ] Update `README.md` in original, commit
