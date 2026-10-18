@@ -56,3 +56,26 @@ git add lib/hello.sh
 git commit -m "Hello uses greeter"
 ```
 
+# Update the Makefile comment and commit
+
+`Makefile`:
+
+```makefile
+# Ensure it runs the updated lib/hello.sh file
+TARGET="lib/hello.sh"
+
+run:
+	bash ${TARGET}
+```
+
+```bash
+git add Makefile
+git commit -m "Updated Makefile"
+make run
+```
+
+```
+bash "lib/hello.sh"
+Hello, World
+```
+
