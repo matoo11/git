@@ -34,3 +34,34 @@ git log --oneline --graph --all --decorate
 
 It has the same commits as `hello`.
 
+# Show the remote name and details
+
+```bash
+git remote
+```
+
+```
+origin
+```
+
+`origin` is the default name git gives to the repo I cloned from.
+
+```bash
+git remote -v
+git remote show origin
+```
+
+```
+* remote origin
+  Fetch URL: /home/matooqy/Downloads/git/work/hello
+  Push  URL: /home/matooqy/Downloads/git/work/hello
+  HEAD branch: main
+  Remote branches:
+    greet tracked
+    main  tracked
+  Local branch configured for 'git pull':
+    main merges with remote main
+  Local ref configured for 'git push':
+    main pushes to main (up to date)
+```
+
