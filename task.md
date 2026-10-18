@@ -80,7 +80,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Show remote name + details
 - [x] List local and remote branches
 - [x] Update `README.md` in original, commit
-- [ ] In clone: fetch, show logs (includes new commit)
+- [x] In clone: fetch, show logs (includes new commit)
 - [ ] Merge `origin/main` into local `main`
 - [ ] Local `greet` tracking `origin/greet`
 - [ ] Add a remote, push `main` and `greet`

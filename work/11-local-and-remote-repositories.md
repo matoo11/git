@@ -99,3 +99,37 @@ git add README.md
 git commit -m "Changed README in original"
 ```
 
+# In cloned_hello: fetch and show logs
+
+```bash
+cd ../cloned_hello
+git fetch
+```
+
+```
+From /home/matooqy/Downloads/git/work/hello
+   b4ae8ba..c92e780  main       -> origin/main
+```
+
+```bash
+git log --oneline --all --decorate
+```
+
+```
+c92e780 (origin/main, origin/HEAD) Changed README in original
+b4ae8ba (HEAD -> main, origin/greet) Updated Makefile
+c68449b Added greeter function
+...
+```
+
+The new commit is in `origin/main`, but my local `main` did **not** move.
+`git fetch` only downloads. It does not change my files:
+
+```bash
+cat README.md
+```
+
+```
+This is the Hello World example from the git project.
+```
+
