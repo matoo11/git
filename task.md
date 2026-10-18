@@ -30,10 +30,10 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Return to latest on `main` (no hashes)
 
 ## 5. TAG me — [05-tag-me.md](work/05-tag-me.md)
-- [ ] Tag current version `v1`
-- [ ] Tag previous version `v1-beta` (no hashes)
-- [ ] Move between `v1` and `v1-beta`
-- [ ] List tags
+- [x] Tag current version `v1`
+- [x] Tag previous version `v1-beta` (no hashes)
+- [x] Move between `v1` and `v1-beta`
+- [x] List tags
 
 ## 6. Changed your mind? — [06-changed-your-mind.md](work/06-changed-your-mind.md)
 - [ ] Bad comment → discard before staging
