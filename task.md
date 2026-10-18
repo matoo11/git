@@ -41,7 +41,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Unwanted committed change → revert commit
 - [x] Tag latest commit `oops`, reset back to `v1`
 - [x] Show logs including deleted commits (`oops`)
-- [ ] Remove unreferenced commits (no logs left for them)
+- [x] Remove unreferenced commits (no logs left for them)
 - [ ] Add author comment, commit
 - [ ] Add author email, amend last commit (no new commit)
 

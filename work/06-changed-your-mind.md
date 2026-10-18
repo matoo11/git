@@ -156,3 +156,34 @@ c4b32f4 (tag: oops) Revert "unwanted comment"
 6ab7739 First commit
 ```
 
+# Clean unreferenced commits (no logs for deleted commits)
+
+```bash
+git tag -d oops                      # 1. remove the tag (nothing points to the commits now)
+git reflog expire --expire=now --all # 2. clear the reflog (git's own history of HEAD)
+git gc --prune=now                   # 3. delete objects that nothing points to
+```
+
+Check:
+
+```bash
+git log --oneline --decorate --all
+```
+
+```
+90aeb9d (HEAD -> main, tag: v1) Add default value for name
+4f5b6df (tag: v1-beta) Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
+```
+
+```bash
+git cat-file -t c4b32f4
+```
+
+```
+fatal: Not a valid object name c4b32f4
+```
+
+The deleted commits are really gone now.
+
