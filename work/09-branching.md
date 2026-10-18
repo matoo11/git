@@ -1,82 +1,18 @@
 #### Branching
 
+All commands are run inside `work/hello`.
+
+A **branch** is a separate line of work. I can change things there without touching `main`.
+
 # Create and switch to branch greet
 
 ```bash
-<Write the command here>
+git switch -c greet
 ```
 
-# Create lib/greeter.sh and commit
-
-```bash
-<Write the command here>
+```
+Switched to a new branch 'greet'
 ```
 
-# Update lib/hello.sh, stage and commit
+`-c` means "create". (Old way: `git checkout -b greet`.)
 
-```bash
-<Write the command here>
-```
-
-# Update the Makefile comment and commit
-
-```bash
-<Write the command here>
-```
-
-# Switch back to main
-
-```bash
-<Write the command here>
-```
-
-# Diff main vs greet: Makefile
-
-```bash
-<Write the command here>
-```
-
-# Diff main vs greet: lib/hello.sh
-
-```bash
-<Write the command here>
-```
-
-# Diff main vs greet: lib/greeter.sh
-
-```bash
-<Write the command here>
-```
-
-# Create README.md and commit
-
-```bash
-<Write the command here>
-```
-
-# Show the commit tree of all branches
-
-```bash
-<Write the command here>
-```
-
-
----
-
-## Challenges faced
-
--
-
-## Solutions implemented
-
--
-
-## Lessons learned
-
--
-
-## Commit tree diagram
-
-```
-<Draw the diverging branch history here>
-```
