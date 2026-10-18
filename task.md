@@ -89,7 +89,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 ## 12. Bare repositories — [12-bare-repositories.md](work/12-bare-repositories.md)
 - [x] Explain what a bare repo is and why it's needed
 - [x] Create bare `hello.git` from `hello`
-- [ ] Add `hello.git` as remote `shared` to `hello`
+- [x] Add `hello.git` as remote `shared` to `hello`
 - [ ] Update `README.md`, commit, push to shared
 - [ ] In `cloned_hello`: pull from shared
 

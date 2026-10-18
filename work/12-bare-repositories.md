@@ -26,3 +26,16 @@ branches  config  description  HEAD  hooks  info  objects  packed-refs  refs
 
 These are the same things that are inside `.git/` in a normal repo. There is no `lib/`, no `README.md`.
 
+# Add hello.git as a remote to hello
+
+```bash
+cd hello
+git remote add shared ../hello.git
+git remote -v
+```
+
+```
+shared	../hello.git (fetch)
+shared	../hello.git (push)
+```
+
