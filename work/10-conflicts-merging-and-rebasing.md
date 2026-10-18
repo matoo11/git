@@ -242,3 +242,46 @@ Ali
 Hello, Ali
 ```
 
+## Fast-forwarding
+
+A **fast-forward** merge happens when the branch I merge into (`main`) has **no new commits** of its own.
+Git does not need a merge commit. It just moves the `main` pointer forward to the last commit of `greet`.
+
+```
+Before:  A ─ B (main) ─ C ─ D (greet)
+After:   A ─ B ─ C ─ D (main, greet)
+```
+
+Here it worked because after the rebase, `greet` was directly on top of `main`.
+
+## Merging vs rebasing
+
+| | Merge | Rebase |
+|---|---|---|
+| What it does | Joins 2 branches with a new **merge commit** | Moves my commits **on top of** the other branch |
+| History | Keeps the real history, with branches | Clean **straight line** |
+| Commit hashes | Old commits stay the same | My commits get **new hashes** |
+| Conflicts | Fixed once, in the merge commit | Fixed for each commit that conflicts |
+| When to use | Shared/public branches | My own local branch, before I share it |
+
+Rule: **don't rebase commits that are already pushed** and used by other people, because rebase changes the history.
+
+---
+
+## Challenges faced
+
+- I got the same conflict two times: one time in the merge and one time in the rebase.
+- `--ours` and `--theirs` mean different things in a merge and in a rebase.
+
+## Solutions implemented
+
+- In the merge (`main` into `greet`): `main` = theirs → `git checkout --theirs`.
+- In the rebase (`greet` on `main`): `main` = ours → `git checkout --ours`.
+- To undo the merges, I used `git reset --hard` to go back to the commit before the first merge.
+
+## Lessons learned
+
+- A conflict happens when 2 branches change the same lines.
+- Git marks the conflict with `<<<<<<<`, `=======` and `>>>>>>>`.
+- After the fix: `git add`, then `git commit` (merge) or `git rebase --continue` (rebase).
+- Rebase + fast-forward merge gives a clean history.

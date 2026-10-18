@@ -72,7 +72,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Reset `greet` to before the first merge
 - [x] Rebase `greet` onto `main`
 - [x] Merge `greet` into `main`
-- [ ] Explain fast-forward and merge vs rebase
+- [x] Explain fast-forward and merge vs rebase
 
 ## 11. Local and remote repositories — [11-local-and-remote-repositories.md](work/11-local-and-remote-repositories.md)
 - [ ] Clone `hello` → `work/cloned_hello`
