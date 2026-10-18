@@ -9,18 +9,18 @@ git log --oneline
 ```
 
 ```
-2f6d456 Add default value for name
-195a0f9 Add comment
-be1ffb6 Use first argument as name
-be44bb0 First commit
+90aeb9d Add default value for name
+4f5b6df Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
 ```
 
 # Restore the first snapshot
 
-The first commit is `be44bb0`.
+The first commit is `6ab7739`.
 
 ```bash
-git checkout be44bb0
+git checkout 6ab7739
 ```
 
 Git says: `You are in 'detached HEAD' state`.
@@ -46,7 +46,7 @@ git checkout main~1
 ```
 
 ```
-HEAD is now at 195a0f9 Add comment
+HEAD is now at 4f5b6df Add comment
 ```
 
 # Print hello.sh

@@ -2,7 +2,7 @@
 
 All commands are run inside `work/hello`.
 
-A **tag** is a name for a commit, like a bookmark. It is easier to remember `v1` than `2f6d456`.
+A **tag** is a name for a commit, like a bookmark. It is easier to remember `v1` than `90aeb9d`.
 
 # Tag the current version as v1
 
@@ -29,7 +29,7 @@ cat hello.sh
 ```
 
 ```
-HEAD is now at 195a0f9 Add comment
+HEAD is now at 4f5b6df Add comment
 #!/bin/bash
 
 # Default is "World"
@@ -42,7 +42,7 @@ cat hello.sh
 ```
 
 ```
-HEAD is now at 2f6d456 Add default value for name
+HEAD is now at 90aeb9d Add default value for name
 #!/bin/bash
 
 # Default is "World"
@@ -74,10 +74,10 @@ git log --pretty=format:"* %h %ad | %s%d [%an]" --date=short
 ```
 
 ```
-* 2f6d456 2026-10-18 | Add default value for name (HEAD -> main, tag: v1) [alimahdi]
-* 195a0f9 2026-10-18 | Add comment (tag: v1-beta) [alimahdi]
-* be1ffb6 2026-10-18 | Use first argument as name [alimahdi]
-* be44bb0 2026-10-18 | First commit [alimahdi]
+* 90aeb9d 2026-10-18 | Add default value for name (HEAD -> main, tag: v1) [alimahdi]
+* 4f5b6df 2026-10-18 | Add comment (tag: v1-beta) [alimahdi]
+* 4e89244 2026-10-18 | Use first argument as name [alimahdi]
+* 6ab7739 2026-10-18 | First commit [alimahdi]
 ```
 
 ---

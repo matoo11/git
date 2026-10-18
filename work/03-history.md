@@ -11,7 +11,7 @@ git log
 This shows every commit with the full hash, author, date and message.
 
 ```
-commit 2f6d45665faaf7a29fe6d5dae09c3d0f38e670dd
+commit 90aeb9dd1968af5e01ff6e5ddde0056689995c1d
 Author: alimahdi <aliimahdi29999911@gmail.com>
 Date:   Sun Oct 18 20:06:48 2026 +0300
 
@@ -28,10 +28,10 @@ git log --oneline
 One line for each commit: the short hash and the message.
 
 ```
-2f6d456 Add default value for name
-195a0f9 Add comment
-be1ffb6 Use first argument as name
-be44bb0 First commit
+90aeb9d Add default value for name
+4f5b6df Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
 ```
 
 # Controlled entries: last 2 entries
@@ -43,8 +43,8 @@ git log --oneline -2
 `-2` means "show only the last 2 commits".
 
 ```
-2f6d456 Add default value for name
-195a0f9 Add comment
+90aeb9d Add default value for name
+4f5b6df Add comment
 ```
 
 # Controlled entries: commits within the last 5 minutes
@@ -65,10 +65,10 @@ git log --pretty=format:"* %h %ad | %s%d [%an]" --date=short
 ```
 
 ```
-* 2f6d456 2026-10-18 | Add default value for name (HEAD -> main) [alimahdi]
-* 195a0f9 2026-10-18 | Add comment [alimahdi]
-* be1ffb6 2026-10-18 | Use first argument as name [alimahdi]
-* be44bb0 2026-10-18 | First commit [alimahdi]
+* 90aeb9d 2026-10-18 | Add default value for name (HEAD -> main) [alimahdi]
+* 4f5b6df 2026-10-18 | Add comment [alimahdi]
+* 4e89244 2026-10-18 | Use first argument as name [alimahdi]
+* 6ab7739 2026-10-18 | First commit [alimahdi]
 ```
 
 What each part means:

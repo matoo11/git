@@ -122,10 +122,10 @@ Result:
 
 ```
 $ git log --oneline
-2f6d456 Add default value for name
-195a0f9 Add comment
-be1ffb6 Use first argument as name
-be44bb0 First commit
+90aeb9d Add default value for name
+4f5b6df Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
 ```
 
 ---
