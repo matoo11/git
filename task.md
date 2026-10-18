@@ -12,10 +12,10 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Create `work/hello/hello.sh` with `echo "Hello, World"`
 - [x] `git init` inside `hello/`
 - [x] Check status, act on it (stage + commit)
-- [ ] Change to `#!/bin/bash` + `echo "Hello, $1"`, stage, commit (clean tree)
-- [ ] Add comment + default name version, stage it
-- [ ] Commit 1: comment on line 3 only
-- [ ] Commit 2: lines 4 and 5
+- [x] Change to `#!/bin/bash` + `echo "Hello, $1"`, stage, commit (clean tree)
+- [x] Add comment + default name version, stage it
+- [x] Commit 1: comment on line 3 only
+- [x] Commit 2: lines 4 and 5
 
 ## 3. History — [03-history.md](work/03-history.md)
 - [ ] Show history

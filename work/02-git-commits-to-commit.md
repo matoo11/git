@@ -32,45 +32,116 @@ git commit -m "First commit"
 
 # Change hello.sh to use $1
 
+I open `hello.sh` and change it to:
+
 ```bash
-<Write the command here>
+#!/bin/bash
+
+echo "Hello, $1"
 ```
+
+`$1` is the first word I give to the script. Example: `bash hello.sh Ali` prints `Hello, Ali`.
 
 # Stage the changed file and commit (working tree clean)
 
 ```bash
-<Write the command here>
+git add hello.sh
+git commit -m "Use first argument as name"
+git status
 ```
+
+Output: `nothing to commit, working tree clean`. This means everything is saved.
 
 # Modify hello.sh with the comment and default name, then stage it
 
+I change `hello.sh` to:
+
 ```bash
-<Write the command here>
+#!/bin/bash
+
+# Default is "World"
+name=${1:-"World"}
+echo "Hello, $name"
+```
+
+```bash
+git add hello.sh
+git status
+```
+
+Output: `M  hello.sh`. The file is changed and staged.
+
+But the task wants **two** commits, not one. So I unstage the file first:
+
+```bash
+git restore --staged hello.sh
 ```
 
 # First commit: the comment on line 3
 
+I keep only the new comment (line 3) in the file:
+
 ```bash
-<Write the command here>
+#!/bin/bash
+
+# Default is "World"
+echo "Hello, $1"
+```
+
+```bash
+git add hello.sh
+git commit -m "Add comment"
 ```
 
 # Second commit: changes on lines 4 and 5
 
+Now I add lines 4 and 5:
+
 ```bash
-<Write the command here>
+#!/bin/bash
+
+# Default is "World"
+name=${1:-"World"}
+echo "Hello, $name"
 ```
 
+```bash
+git add hello.sh
+git commit -m "Add default value for name"
+git status
+```
+
+Test it:
+
+```bash
+bash hello.sh        # Hello, World
+bash hello.sh Ali    # Hello, Ali
+```
+
+Result:
+
+```
+$ git log --oneline
+2f6d456 Add default value for name
+195a0f9 Add comment
+be1ffb6 Use first argument as name
+be44bb0 First commit
+```
 
 ---
 
 ## Challenges faced
 
--
+- The task wants the comment and the code in **two different commits**, but I already staged everything together.
 
 ## Solutions implemented
 
--
+- I unstaged the file with `git restore --staged hello.sh`.
+- Then I added the changes in two parts: first the comment, then the code.
+- Another way is `git add -p`. It lets you choose which parts of a file to stage.
 
 ## Lessons learned
 
--
+- `git status` tells me what to do next (untracked, modified, staged, or clean).
+- Staging (`git add`) lets me choose what goes into the next commit.
+- Small commits with one idea each make the history easy to read.
