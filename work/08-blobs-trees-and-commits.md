@@ -54,3 +54,44 @@ ls refs/heads refs/tags
 | `COMMIT_EDITMSG` | The message of the last commit. |
 | `ORIG_HEAD` | Where HEAD was before a big change (reset, merge, rebase). |
 
+# Find the latest object hash
+
+The latest object is the last commit. HEAD points to it:
+
+```bash
+git rev-parse HEAD
+```
+
+```
+94d1134e940849167ef388c3d0b991a64bed006f
+```
+
+(Or: `git log -1 --format=%H`.)
+
+# Print the type of the object
+
+```bash
+git cat-file -t 94d1134
+```
+
+```
+commit
+```
+
+# Print the content of the object
+
+```bash
+git cat-file -p 94d1134
+```
+
+```
+tree e49dbd07bee8b3af3962c6dae10ed7212dfe7b9b
+parent 9a40177cca92614ef4f67187dce3867fd1ffca48
+author alimahdi <aliimahdi29999911@gmail.com> 1792345071 +0300
+committer alimahdi <aliimahdi29999911@gmail.com> 1792345071 +0300
+
+Added a Makefile
+```
+
+A commit has: a **tree** (the files), a **parent** (the commit before), the author, the committer and the message.
+
