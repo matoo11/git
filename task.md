@@ -83,7 +83,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] In clone: fetch, show logs (includes new commit)
 - [x] Merge `origin/main` into local `main`
 - [x] Local `greet` tracking `origin/greet`
-- [ ] Add a remote, push `main` and `greet`
+- [x] Add a remote, push `main` and `greet`
 - [ ] Audit answer: single command for fetch + merge
 
 ## 12. Bare repositories — [12-bare-repositories.md](work/12-bare-repositories.md)

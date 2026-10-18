@@ -170,3 +170,36 @@ git branch -vv
 
 `[origin/greet]` shows that local `greet` **tracks** the remote `greet`.
 
+# Add a remote and push main and greet
+
+I make a new empty repo to use as a remote, and add it with the name `backup`:
+
+```bash
+git init --bare ../remote_hello.git
+git remote add backup ../remote_hello.git
+git push backup main greet
+```
+
+```
+To ../remote_hello.git
+ * [new branch]      main -> main
+ * [new branch]      greet -> greet
+```
+
+Check:
+
+```bash
+git remote -v
+git ls-remote backup
+```
+
+```
+backup	../remote_hello.git (fetch)
+backup	../remote_hello.git (push)
+origin	/home/matooqy/Downloads/git/work/hello (fetch)
+origin	/home/matooqy/Downloads/git/work/hello (push)
+
+b4ae8ba91d5ed852e4877ab30035ec1b2c993bd5	refs/heads/greet
+c92e7806fb13018e0281467ad305e9421d1ddd43	refs/heads/main
+```
+
