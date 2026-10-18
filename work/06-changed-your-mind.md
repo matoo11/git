@@ -32,3 +32,41 @@ cat hello.sh
 
 The file is back to the last commit.
 
+# Add the unwanted comment, stage it
+
+I change `hello.sh` to:
+
+```bash
+#!/bin/bash
+
+# This is an unwanted but staged comment
+name=${1:-"World"}
+
+echo "Hello, $name"
+```
+
+```bash
+git add hello.sh
+git status --short
+```
+
+```
+M  hello.sh
+```
+
+Now the change is **staged**.
+
+# Clean the staging area and discard the changes
+
+```bash
+git restore --staged hello.sh   # 1. take it out of the staging area
+git restore hello.sh            # 2. throw away the change in the file
+git status
+```
+
+```
+nothing to commit, working tree clean
+```
+
+(Old way: `git reset HEAD hello.sh` and `git checkout hello.sh`.)
+
