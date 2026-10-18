@@ -35,3 +35,25 @@ git log --oneline --graph --all
 
 Git made a **merge commit** (`c6b98d8`). It has 2 parents.
 
+# Switch to main branch and make changes to hello.sh file
+
+```bash
+git switch main
+```
+
+`lib/hello.sh`:
+
+```bash
+#!/bin/bash
+
+echo "What's your name"
+read my_name
+
+echo "Hello, $my_name"
+```
+
+```bash
+git add lib/hello.sh
+git commit -m "Updated hello.sh to read name"
+```
+
