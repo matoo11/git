@@ -108,3 +108,33 @@ c4b32f4 Revert "unwanted comment"
 ...
 ```
 
+# Tag the latest commit as oops
+
+```bash
+git tag oops
+```
+
+# Remove commits after v1 (HEAD points to v1)
+
+```bash
+git reset --hard v1
+```
+
+```
+HEAD is now at 90aeb9d Add default value for name
+```
+
+`reset --hard` moves the branch back to `v1` and changes the files to match it.
+The 2 commits after `v1` are no longer on `main`.
+
+```bash
+git log --oneline --decorate
+```
+
+```
+90aeb9d (HEAD -> main, tag: v1) Add default value for name
+4f5b6df (tag: v1-beta) Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
+```
+
