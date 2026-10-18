@@ -155,3 +155,53 @@ git add README.md
 git commit -m "Added README"
 ```
 
+# Show the commit tree of all branches
+
+```bash
+git log --oneline --graph --all --decorate
+```
+
+```
+* 754049b (greet) Updated Makefile
+* 84d65a4 Hello uses greeter
+* 8a78bf7 Added greeter function
+| * 8e87c73 (HEAD -> main) Added README
+|/
+* 94d1134 Added a Makefile
+* 9a40177 Moved hello.sh to lib
+* 42aee32 add author
+* 90aeb9d (tag: v1) Add default value for name
+* 4f5b6df (tag: v1-beta) Add comment
+* 4e89244 Use first argument as name
+* 6ab7739 First commit
+```
+
+## Commit tree diagram
+
+```
+                              8a78bf7 ── 84d65a4 ── 754049b   (greet)
+                             /
+6ab7739 ─ 4e89244 ─ 4f5b6df ─ 90aeb9d ─ 42aee32 ─ 9a40177 ─ 94d1134
+         (v1-beta)  (v1)                                     \
+                                                              8e87c73   (main)
+```
+
+Both branches start from `94d1134 Added a Makefile`. After that they **diverge** (go different ways):
+- `greet` has 3 new commits (greeter).
+- `main` has 1 new commit (README).
+
+---
+
+## Challenges faced
+
+- After I made `README.md` on `main`, the two branches have different commits. It is hard to see this with a normal `git log`.
+
+## Solutions implemented
+
+- I used `git log --graph --all` to see all branches as a tree.
+
+## Lessons learned
+
+- `git switch -c <name>` creates a branch and moves to it.
+- Commits on one branch do not change the other branch.
+- `git diff branch1 branch2 -- <file>` compares one file between two branches.
