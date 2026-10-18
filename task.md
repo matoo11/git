@@ -46,7 +46,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Add author email, amend last commit (no new commit)
 
 ## 7. Move it — [07-move-it.md](work/07-move-it.md)
-- [ ] `git mv` `hello.sh` → `lib/hello.sh`, commit
+- [x] `git mv` `hello.sh` → `lib/hello.sh`, commit
 - [ ] Create `Makefile`, commit
 
 ## 8. Blobs, trees and commits — [08-blobs-trees-and-commits.md](work/08-blobs-trees-and-commits.md)
