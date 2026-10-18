@@ -11,3 +11,18 @@ Why it is needed:
 
 By convention, the name of a bare repo ends with `.git`.
 
+# Create bare repo hello.git from hello
+
+I am in `work/`:
+
+```bash
+git clone --bare hello hello.git
+ls hello.git
+```
+
+```
+branches  config  description  HEAD  hooks  info  objects  packed-refs  refs
+```
+
+These are the same things that are inside `.git/` in a normal repo. There is no `lib/`, no `README.md`.
+
