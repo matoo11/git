@@ -187,3 +187,75 @@ fatal: Not a valid object name c4b32f4
 
 The deleted commits are really gone now.
 
+# Add the author comment and commit
+
+I change `hello.sh` to:
+
+```bash
+#!/bin/bash
+
+# Default is World
+# Author: Jim Weirich
+name=${1:-"World"}
+
+echo "Hello, $name"
+```
+
+```bash
+git add hello.sh
+git commit -m "add author"
+```
+
+# Add the author email and amend the last commit
+
+I forgot the email. I change line 4:
+
+```bash
+# Author: Jim Weirich (jim@somewhere.com)
+```
+
+```bash
+git add hello.sh
+git commit --amend --no-edit
+```
+
+`--amend` puts the change into the **last commit**. No new commit is made.
+`--no-edit` keeps the same message.
+
+```bash
+git log --oneline --decorate
+```
+
+```
+42aee32 (HEAD -> main) add author
+90aeb9d (tag: v1) Add default value for name
+4f5b6df (tag: v1-beta) Add comment
+4e89244 Use first argument as name
+6ab7739 First commit
+```
+
+There is still only one "add author" commit.
+
+---
+
+## Challenges faced
+
+- After `git reset --hard v1`, the commits were hidden but **not deleted**. `git log --all` still showed them because of the `oops` tag.
+- Even after deleting the tag, git keeps old commits for some time (in the reflog).
+
+## Solutions implemented
+
+- I deleted the tag, cleared the reflog, and ran `git gc --prune=now`. Then the commits were really gone.
+
+## Lessons learned
+
+| Situation | Command |
+|-----------|---------|
+| Change not staged | `git restore <file>` |
+| Change staged | `git restore --staged <file>` then `git restore <file>` |
+| Change committed (keep history) | `git revert HEAD` |
+| Change committed (remove it) | `git reset --hard <commit>` |
+| Fix the last commit | `git commit --amend` |
+
+- `revert` is safe for shared work, because it does not change the history.
+- `reset --hard` and `--amend` change the history. Use them only on commits that are not pushed.

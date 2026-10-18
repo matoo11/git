@@ -42,8 +42,8 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Tag latest commit `oops`, reset back to `v1`
 - [x] Show logs including deleted commits (`oops`)
 - [x] Remove unreferenced commits (no logs left for them)
-- [ ] Add author comment, commit
-- [ ] Add author email, amend last commit (no new commit)
+- [x] Add author comment, commit
+- [x] Add author email, amend last commit (no new commit)
 
 ## 7. Move it — [07-move-it.md](work/07-move-it.md)
 - [ ] `git mv` `hello.sh` → `lib/hello.sh`, commit
