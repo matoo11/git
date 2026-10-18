@@ -1,72 +1,37 @@
 #### Conflicts, merging and rebasing
 
+All commands are run inside `work/hello`.
+
 # Merge main into greet branch
 
-```bash
-<Write the command here>
-```
-
-# Switch to main branch and make changes to hello.sh file
+`main` has a new commit (README) that `greet` does not have. I bring it into `greet`:
 
 ```bash
-<Write the command here>
+git switch greet
+git merge main
 ```
 
-# Merging main into greet branch (conflict)
+```
+Merge made by the 'ort' strategy.
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+```
 
 ```bash
-<Write the command here>
+git log --oneline --graph --all
 ```
 
-# Resolve the conflict (accept changes from main)
-
-```bash
-<Write the command here>
+```
+*   c6b98d8 Merge branch 'main' into greet
+|\
+| * 8e87c73 Added README
+* | 754049b Updated Makefile
+* | 84d65a4 Hello uses greeter
+* | 8a78bf7 Added greeter function
+|/
+* 94d1134 Added a Makefile
 ```
 
-# After resolving, stage the changes and commit
+Git made a **merge commit** (`c6b98d8`). It has 2 parents.
 
-```bash
-<Write the command here>
-```
-
-# Go back to the point before the initial merge
-
-```bash
-<Write the command here>
-```
-
-# Rebasing greet branch onto main
-
-```bash
-<Write the command here>
-```
-
-# Merging greet into main
-
-```bash
-<Write the command here>
-```
-
-
----
-
-## Challenges faced
-
--
-
-## Solutions implemented
-
--
-
-## Lessons learned
-
--
-
-## Fast-forwarding
-
-<Explain here>
-
-## Merging vs rebasing
-
-<Explain here>
