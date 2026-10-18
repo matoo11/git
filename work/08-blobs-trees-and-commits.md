@@ -1,70 +1,56 @@
 #### blobs, trees and commits
 
+All commands are run inside `work/hello`.
+
 # Explore the .git/ directory
 
 ```bash
-<Write the command here>
+cd .git
+ls -p
 ```
 
-# Find the latest object hash
+```
+branches/  COMMIT_EDITMSG  config  description  HEAD  hooks/
+index  info/  logs/  objects/  ORIG_HEAD  packed-refs  refs/
+```
 
 ```bash
-<Write the command here>
+cat HEAD
 ```
 
-# Print the type of the object
+```
+ref: refs/heads/main
+```
 
 ```bash
-<Write the command here>
+cat config
 ```
 
-# Print the content of the object
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+```
 
 ```bash
-<Write the command here>
+ls objects
+ls refs/heads refs/tags
 ```
-
-# Dump the directory tree referenced by the commit
-
-```bash
-<Write the command here>
-```
-
-# Dump the lib/ directory
-
-```bash
-<Write the command here>
-```
-
-# Dump the hello.sh file
-
-```bash
-<Write the command here>
-```
-
-
----
-
-## Challenges faced
-
--
-
-## Solutions implemented
-
--
-
-## Lessons learned
-
--
 
 ## .git/ explanation (for the audit)
 
 | Entry | Purpose |
 |-------|---------|
-| `objects/` | |
-| `config` | |
-| `refs/` | |
-| `HEAD` | |
-| `index` | |
-| `hooks/` | |
-| `logs/` | |
+| `objects/` | The **database** of git. Every file (blob), folder (tree) and commit is saved here, named by its hash. The first 2 letters of the hash are the folder name. |
+| `config` | Settings for **this repo only** (for example remotes and branches). |
+| `refs/` | Pointers to commits. `refs/heads/` = branches, `refs/tags/` = tags, `refs/remotes/` = remote branches. Each file has one commit hash inside. |
+| `HEAD` | Says **where I am now**. Usually it points to a branch (`ref: refs/heads/main`). In detached HEAD it holds a commit hash. |
+| `index` | The **staging area**. What I `git add` goes here. |
+| `hooks/` | Scripts that git can run on events (like before a commit). |
+| `logs/` | The **reflog**: the history of where HEAD and the branches pointed. |
+| `packed-refs` | Many refs (like tags) saved together in one file. |
+| `COMMIT_EDITMSG` | The message of the last commit. |
+| `ORIG_HEAD` | Where HEAD was before a big change (reset, merge, rebase). |
+

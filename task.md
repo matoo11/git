@@ -50,7 +50,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Create `Makefile`, commit
 
 ## 8. Blobs, trees and commits — [08-blobs-trees-and-commits.md](work/08-blobs-trees-and-commits.md)
-- [ ] Explore `.git/` — explain `objects/`, `config`, `refs/`, `HEAD`
+- [x] Explore `.git/` — explain `objects/`, `config`, `refs/`, `HEAD`
 - [ ] Find latest object hash, print its type and content
 - [ ] Dump the tree of the commit
 - [ ] Dump `lib/` and `hello.sh`
