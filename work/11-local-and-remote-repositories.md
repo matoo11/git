@@ -65,3 +65,22 @@ git remote show origin
     main pushes to main (up to date)
 ```
 
+# List all remote and local branches
+
+```bash
+git branch -a
+```
+
+```
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/greet
+  remotes/origin/main
+```
+
+- `main` is a **local** branch.
+- `remotes/origin/...` are **remote** branches (copies of the branches in `hello`).
+- There is no local `greet` yet.
+
+(`git branch` = local only, `git branch -r` = remote only, `git branch -a` = all.)
+

@@ -78,7 +78,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Clone `hello` → `work/cloned_hello`
 - [x] Show clone logs
 - [x] Show remote name + details
-- [ ] List local and remote branches
+- [x] List local and remote branches
 - [ ] Update `README.md` in original, commit
 - [ ] In clone: fetch, show logs (includes new commit)
 - [ ] Merge `origin/main` into local `main`
