@@ -71,7 +71,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 - [x] Resolve accepting `main`, commit
 - [x] Reset `greet` to before the first merge
 - [x] Rebase `greet` onto `main`
-- [ ] Merge `greet` into `main`
+- [x] Merge `greet` into `main`
 - [ ] Explain fast-forward and merge vs rebase
 
 ## 11. Local and remote repositories — [11-local-and-remote-repositories.md](work/11-local-and-remote-repositories.md)

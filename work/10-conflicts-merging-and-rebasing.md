@@ -209,3 +209,36 @@ The history is a **straight line** now. No merge commits.
 
 Note: the commit `Hello uses greeter` is gone. I kept `main`'s version of `hello.sh`, so this commit had no changes left, and git dropped it.
 
+# Merging greet into main
+
+```bash
+git switch main
+git merge greet
+```
+
+```
+Updating 583c186..b4ae8ba
+Fast-forward
+ Makefile       | 1 +
+ lib/greeter.sh | 6 ++++++
+```
+
+```
+* b4ae8ba (HEAD -> main, greet) Updated Makefile
+* c68449b Added greeter function
+* 583c186 Updated hello.sh to read name
+* 8e87c73 Added README
+```
+
+Test:
+
+```bash
+make run
+```
+
+```
+What's your name
+Ali
+Hello, Ali
+```
+
