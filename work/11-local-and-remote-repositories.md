@@ -133,3 +133,26 @@ cat README.md
 This is the Hello World example from the git project.
 ```
 
+# Merge origin/main into local main
+
+```bash
+git merge origin/main
+```
+
+```
+Updating b4ae8ba..c92e780
+Fast-forward
+ README.md | 1 +
+```
+
+```bash
+cat README.md
+```
+
+```
+This is the Hello World example from the git project.
+(changed in the original)
+```
+
+Now my local `main` has the change.
+
