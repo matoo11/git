@@ -84,3 +84,18 @@ git branch -a
 
 (`git branch` = local only, `git branch -r` = remote only, `git branch -a` = all.)
 
+# Update README.md in the original repo and commit
+
+In `work/hello`, `README.md`:
+
+```
+This is the Hello World example from the git project.
+(changed in the original)
+```
+
+```bash
+cd ../hello
+git add README.md
+git commit -m "Changed README in original"
+```
+
