@@ -67,7 +67,7 @@ Each section has its own file in [work/](work/). Write the commands you actually
 ## 10. Conflicts, merging and rebasing — [10-conflicts-merging-and-rebasing.md](work/10-conflicts-merging-and-rebasing.md)
 - [x] Merge `main` into `greet`
 - [x] On `main`: change `lib/hello.sh` (read name), commit
-- [ ] Merge `main` into `greet` → conflict
+- [x] Merge `main` into `greet` → conflict
 - [ ] Resolve accepting `main`, commit
 - [ ] Reset `greet` to before the first merge
 - [ ] Rebase `greet` onto `main`

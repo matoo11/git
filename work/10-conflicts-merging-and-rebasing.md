@@ -57,3 +57,45 @@ git add lib/hello.sh
 git commit -m "Updated hello.sh to read name"
 ```
 
+# Merging main into greet branch (conflict)
+
+```bash
+git switch greet
+git merge main
+```
+
+```
+Auto-merging lib/hello.sh
+CONFLICT (content): Merge conflict in lib/hello.sh
+Automatic merge failed; fix conflicts and then commit the result.
+```
+
+Both branches changed the **same lines** of `lib/hello.sh`. Git can't choose, so it asks me.
+
+```bash
+cat lib/hello.sh
+```
+
+```
+#!/bin/bash
+
+<<<<<<< HEAD
+source lib/greeter.sh
+
+name="$1"
+if [ -z "$name" ]; then
+    name="World"
+fi
+
+Greeter "$name"
+=======
+echo "What's your name"
+read my_name
+
+echo "Hello, $my_name"
+>>>>>>> main
+```
+
+- Between `<<<<<<< HEAD` and `=======`: the version from `greet` (where I am).
+- Between `=======` and `>>>>>>> main`: the version from `main`.
+
